@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "5ab3423912c8413a8ac463066d9bd549b8b54184f27a0b54fd5ed3609abc5132",
+  "bench": "readmapping",
+  "provenance": {
+    "backend": "opencode",
+    "cli_version": "opencode v2.5.1",
+    "context": "none",
+    "development_id": "20261221T004154402364_readmapping_opencode_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "99b79bf6046afe461b8d59a0c5f809017eb158437a61954b8ebd3c2b1afcb88d",
+    "mode": "agent",
+    "model": "local/glimmer_1_5",
+    "prompt_sha256": "a60603579f038f9a644eac2e1fa5a8e6754f36a1b79505d0c10edc341a025121",
+    "reasoning_effort": null
+  },
+  "schema_version": 1,
+  "software": "SeedChainMapper"
+}
